@@ -1,14 +1,13 @@
-
 import React, { useState, useMemo } from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
-import { GAMES } from './constants.tsx';
+import { GAMES } from './constants.ts';
 import Navbar from './components/Navbar.tsx';
 import HomeView from './components/HomeView.tsx';
 import GameView from './components/GameView.tsx';
 import Sidebar from './components/Sidebar.tsx';
 import Footer from './components/Footer.tsx';
 
-const App: React.FC = () => {
+const App = () => {
   const [searchQuery, setSearchQuery] = useState('');
 
   const filteredGames = useMemo(() => {
@@ -28,7 +27,6 @@ const App: React.FC = () => {
         />
         
         <div className="flex flex-1 overflow-hidden">
-          {/* Sidebar now lists all games instead of categories */}
           <Sidebar />
           
           <main className="flex-1 overflow-y-auto p-4 md:p-8">

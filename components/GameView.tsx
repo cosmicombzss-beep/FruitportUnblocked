@@ -1,10 +1,9 @@
-
 import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { GAMES } from '../constants.tsx';
+import { GAMES } from '../constants.ts';
 
-const GameView: React.FC = () => {
-  const { id } = useParams<{ id: string }>();
+const GameView = () => {
+  const { id } = useParams();
   const navigate = useNavigate();
   const game = GAMES.find(g => g.id === id);
   const [isFullscreen, setIsFullscreen] = useState(false);

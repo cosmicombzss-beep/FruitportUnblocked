@@ -1,14 +1,7 @@
-
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Game } from '../types';
 
-interface GameCardProps {
-  game: Game;
-  featured?: boolean;
-}
-
-const GameCard: React.FC<GameCardProps> = ({ game, featured = false }) => {
+const GameCard = ({ game, featured = false }) => {
   return (
     <Link 
       to={`/game/${game.id}`}
@@ -36,7 +29,6 @@ const GameCard: React.FC<GameCardProps> = ({ game, featured = false }) => {
           </p>
         </div>
 
-        {/* Play Button Overlay */}
         <div className="absolute inset-0 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
           <div className="w-14 h-14 bg-emerald-600 rounded-full flex items-center justify-center shadow-xl shadow-emerald-600/40">
             <svg className="w-6 h-6 text-white ml-1" fill="currentColor" viewBox="0 0 20 20">

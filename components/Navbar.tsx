@@ -1,13 +1,7 @@
-
 import React from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 
-interface NavbarProps {
-  searchQuery: string;
-  setSearchQuery: (query: string) => void;
-}
-
-const Navbar: React.FC<NavbarProps> = ({ searchQuery, setSearchQuery }) => {
+const Navbar = ({ searchQuery, setSearchQuery }) => {
   const navigate = useNavigate();
 
   return (
@@ -48,7 +42,6 @@ const Navbar: React.FC<NavbarProps> = ({ searchQuery, setSearchQuery }) => {
       </div>
 
       <div className="hidden md:flex items-center gap-3 w-10">
-        {/* Actions section placeholder - Discord button removed */}
       </div>
     </nav>
   );

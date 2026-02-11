@@ -1,19 +1,11 @@
-
 import React from 'react';
-import { Game } from '../types.ts';
 import GameCard from './GameCard.tsx';
 
-interface HomeViewProps {
-  games: Game[];
-  searchQuery: string;
-}
-
-const HomeView: React.FC<HomeViewProps> = ({ games, searchQuery }) => {
+const HomeView = ({ games, searchQuery }) => {
   const featuredGames = games.filter(g => g.featured);
 
   return (
     <div className="max-w-7xl mx-auto space-y-12 pb-12">
-      {/* Hero Section */}
       {!searchQuery && featuredGames.length > 0 && (
         <section>
           <div className="flex items-center justify-between mb-6">
@@ -29,7 +21,6 @@ const HomeView: React.FC<HomeViewProps> = ({ games, searchQuery }) => {
         </section>
       )}
 
-      {/* Main Grid */}
       <section>
         <div className="flex items-center justify-between mb-6">
           <h2 className="text-2xl font-bold flex items-center gap-2">
