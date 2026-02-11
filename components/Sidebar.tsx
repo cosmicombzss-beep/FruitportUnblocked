@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { GAMES } from '../constants';
+import { GAMES } from '../constants.tsx';
 
 const Sidebar: React.FC = () => {
   const location = useLocation();

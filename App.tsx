@@ -1,12 +1,12 @@
 
 import React, { useState, useMemo } from 'react';
 import { HashRouter, Routes, Route } from 'react-router-dom';
-import { GAMES } from './constants';
-import Navbar from './components/Navbar';
-import HomeView from './components/HomeView';
-import GameView from './components/GameView';
-import Sidebar from './components/Sidebar';
-import Footer from './components/Footer';
+import { GAMES } from './constants.tsx';
+import Navbar from './components/Navbar.tsx';
+import HomeView from './components/HomeView.tsx';
+import GameView from './components/GameView.tsx';
+import Sidebar from './components/Sidebar.tsx';
+import Footer from './components/Footer.tsx';
 
 const App: React.FC = () => {
   const [searchQuery, setSearchQuery] = useState('');

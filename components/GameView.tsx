@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { useParams, Link, useNavigate } from 'react-router-dom';
-import { GAMES } from '../constants';
+import { GAMES } from '../constants.tsx';
 
 const GameView: React.FC = () => {
   const { id } = useParams<{ id: string }>();

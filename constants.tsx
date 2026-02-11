@@ -1,5 +1,5 @@
 
-import { Game, Category } from './types';
+import { Game, Category } from './types.ts';
 
 export const CATEGORIES: Category[] = [
   { name: 'All', icon: '🎮' },
@@ -88,7 +88,7 @@ export const GAMES: Game[] = [
   },
   {
     id: 'pool',
-    title: '8-Ball Pro',
+    title: 'Pool Pro',
     description: 'The ultimate billiards experience.',
     category: 'Sports',
     iframeUrl: 'https://games.playtouch.net/pool-billiard-championship/',
